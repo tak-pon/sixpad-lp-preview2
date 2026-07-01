@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 288 72">
+  <view id="posture" viewBox="0 0 72 72"/>
+  <view id="walk" viewBox="72 0 72 72"/>
+  <view id="pelvis" viewBox="144 0 72 72"/>
+  <view id="habit" viewBox="216 0 72 72"/>
+  <defs>
+    <g id="person">
+      <circle cx="36" cy="14" r="8" fill="#2b2722"/>
+      <path d="M36 24v22" stroke="#2b2722" stroke-width="6" stroke-linecap="round"/>
+      <path d="M36 30l-13 12" stroke="#2b2722" stroke-width="6" stroke-linecap="round"/>
+      <path d="M36 30l13 12" stroke="#2b2722" stroke-width="6" stroke-linecap="round"/>
+      <path d="M36 46l-10 18" stroke="#2b2722" stroke-width="6" stroke-linecap="round"/>
+      <path d="M36 46l10 18" stroke="#2b2722" stroke-width="6" stroke-linecap="round"/>
+    </g>
+    <g id="posture">
+      <rect width="72" height="72" rx="18" fill="#fffaf1"/>
+      <path d="M18 60h36" stroke="#f07d22" stroke-width="5" stroke-linecap="round"/>
+      <use href="#person"/>
+    </g>
+    <g id="walk">
+      <rect width="72" height="72" rx="18" fill="#fffaf1"/>
+      <circle cx="34" cy="14" r="8" fill="#2b2722"/>
+      <path d="M34 24l5 22" stroke="#2b2722" stroke-width="6" stroke-linecap="round"/>
+      <path d="M37 32l-15 8" stroke="#2b2722" stroke-width="6" stroke-linecap="round"/>
+      <path d="M37 32l16 6" stroke="#2b2722" stroke-width="6" stroke-linecap="round"/>
+      <path d="M39 46l-18 17" stroke="#2b2722" stroke-width="6" stroke-linecap="round"/>
+      <path d="M39 46l17 16" stroke="#2b2722" stroke-width="6" stroke-linecap="round"/>
+      <path d="M16 62h42" stroke="#f07d22" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <g id="pelvis">
+      <rect width="72" height="72" rx="18" fill="#fffaf1"/>
+      <path d="M24 28c-12 8-13 26-2 34 8 6 18 3 21-8 3 11 13 14 21 8 11-8 10-26-2-34" fill="none" stroke="#2b2722" stroke-width="6" stroke-linecap="round"/>
+      <path d="M36 13v42" stroke="#f07d22" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <g id="habit">
+      <rect width="72" height="72" rx="18" fill="#fffaf1"/>
+      <circle cx="36" cy="14" r="8" fill="#2b2722"/>
+      <path d="M36 24v18" stroke="#2b2722" stroke-width="6" stroke-linecap="round"/>
+      <path d="M36 30l-15 9" stroke="#2b2722" stroke-width="6" stroke-linecap="round"/>
+      <path d="M36 30l15 9" stroke="#2b2722" stroke-width="6" stroke-linecap="round"/>
+      <path d="M36 42l-15 19" stroke="#2b2722" stroke-width="6" stroke-linecap="round"/>
+      <path d="M36 42l15 19" stroke="#2b2722" stroke-width="6" stroke-linecap="round"/>
+      <path d="M19 57c10-9 24-9 34 0" fill="none" stroke="#f07d22" stroke-width="5" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <use href="#posture" x="0"/>
+  <use href="#walk" x="72"/>
+  <use href="#pelvis" x="144"/>
+  <use href="#habit" x="216"/>
+</svg>

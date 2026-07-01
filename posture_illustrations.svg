@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 560" role="img" aria-labelledby="title desc">
+  <title id="title">腸腰筋の位置を示す簡易イラスト</title>
+  <desc id="desc">骨盤と背骨、大腿骨の位置関係を簡略化し、腸腰筋をオレンジ色で示した図。</desc>
+  <rect width="560" height="560" rx="36" fill="#fffaf1"/>
+  <circle cx="280" cy="280" r="224" fill="#f7ecd8"/>
+  <path d="M255 86c-14 41-17 80-10 120 5 28 16 54 33 79 17-25 28-51 33-79 7-40 4-79-10-120" fill="none" stroke="#2b2722" stroke-width="18" stroke-linecap="round"/>
+  <path d="M210 254c-54 15-89 53-95 97-4 28 9 56 38 82 32 29 65 38 97 27 22-7 37-23 45-47" fill="none" stroke="#2b2722" stroke-width="18" stroke-linecap="round"/>
+  <path d="M350 254c54 15 89 53 95 97 4 28-9 56-38 82-32 29-65 38-97 27-22-7-37-23-45-47" fill="none" stroke="#2b2722" stroke-width="18" stroke-linecap="round"/>
+  <path d="M253 144c-25 68-43 120-55 156-18 54-16 98 9 132" fill="none" stroke="#f07d22" stroke-width="28" stroke-linecap="round"/>
+  <path d="M307 144c25 68 43 120 55 156 18 54 16 98-9 132" fill="none" stroke="#f07d22" stroke-width="28" stroke-linecap="round"/>
+  <path d="M238 215c-34 43-61 84-81 125-12 25-17 50-14 75" fill="none" stroke="#ffae5d" stroke-width="20" stroke-linecap="round"/>
+  <path d="M322 215c34 43 61 84 81 125 12 25 17 50 14 75" fill="none" stroke="#ffae5d" stroke-width="20" stroke-linecap="round"/>
+  <path d="M236 436c-21 31-39 56-55 75" fill="none" stroke="#2b2722" stroke-width="18" stroke-linecap="round"/>
+  <path d="M324 436c21 31 39 56 55 75" fill="none" stroke="#2b2722" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="280" cy="84" r="32" fill="#2b2722"/>
+  <text x="280" y="510" text-anchor="middle" fill="#2b2722" font-family="sans-serif" font-size="24" font-weight="700">腸腰筋の位置イメージ</text>
+</svg>
